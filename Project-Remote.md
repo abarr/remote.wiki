@@ -1,6 +1,6 @@
 # Creating The Project
 
-Based on the requirements I created a new application using Phoenix, this will give me a template to support the implementation of business logic via `contexts`, a management framework for `Postgres` and a web server for hosting the `API`.
+Based on the requirements, I created a new application using Phoenix; this will give me a template to support business logic implementation via `contexts`, a management framework for `Postgres` and a web server for hosting the `API`.
 
 
 Using `mix` and because there is no web UI pass in the following flags `--no-live`, `--no-mailer`, `--no-gettext`, `--no-assets` and `--no-html`.
@@ -12,11 +12,9 @@ $ cd remote && mix deps.get
 # dependencies downloaded
 ```
 
-Because I am the only one working on the project I will remain on the `main` branch and commit as I progress through the exercise.
+Because I am the only one working on the project, I will remain on the `main` branch and commit as I progress through the exercise.
 
-# Requirments
-
-## Setup
+## Setup Requirments
 
 `mix ecto.setup` will create a `Users` table:
 
@@ -27,9 +25,9 @@ Because I am the only one working on the project I will remain on the `main` bra
 | `inserted_at` | `:utc_datetime_usec` |  | UTC timestamps to provide maximum flexibility |
 | `updated_at` | `:utc_datetime_usec` |  | UTC timestamps to provide maximum flexibility |
 
-It will also seed the database with 1,000,000 rows each with a points value of `0`.
+It will also seed the database with 1,000,000 rows, each with a points value of `0`.
 
-## Steps
+### Steps to create a project
 
 1. Add a `Users` context, `User` schema, a migration file and a `Context API`
 
@@ -77,7 +75,7 @@ end
 
 4. Add function to seeds file to generate 1,000,000 users with `points` value of `0`
 
-The most efficient way to generate a large number of rows is to use the `Postgres` function `generate_series`. 
+The most efficient way to generate many rows is to use the `Postgres` function `generate_series`. 
 
 ```elixir 
 
@@ -113,7 +111,7 @@ defp aliases do
 
 ```
 
-With those changes made I test them
+With those changes made, I test them
 
 ```bash
 $ mix ecto.setup
@@ -134,11 +132,11 @@ FROM generate_series(1, 1000000);
  []
 ```
 
-> TODO: The seeds took 5.7 seconds to run, this might be something to research and see if there is any way to reduce the time.
+> TODO: The seeds took 5.7 seconds to run; this might be something to research and see if there is any way to reduce the time.
 
 A quick test (I use Postico for accessing Postgres databases):
 
-```sql
+```SQL
 
 SELECT COUNT(*) FROM users;
 # 1000000

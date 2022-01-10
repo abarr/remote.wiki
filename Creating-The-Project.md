@@ -25,7 +25,7 @@ Because I am the only one working on the project, I will remain on the `main` br
 
 It will also seed the database with 1,000,000 rows, each with a points value of `0`.
 
-### Steps to create a project
+## Steps to create a project
 
 1. Add a `Users` context, `User` schema, a migration file and a `Context API`
 

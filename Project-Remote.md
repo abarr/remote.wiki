@@ -136,3 +136,11 @@ FROM generate_series(1, 1000000);
 
 > TODO: The seeds took 5.7 seconds to run, this might be something to research and see if there is any way to reduce the time.
 
+A quick test (I use Postico for accessing Postgres databases):
+
+```sql
+
+SELECT COUNT(*) FROM users;
+# 1000000
+
+```

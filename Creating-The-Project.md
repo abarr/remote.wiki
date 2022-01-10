@@ -1,5 +1,3 @@
-# Creating The Project
-
 Based on the requirements, I created a new application using Phoenix; this will give me a template to support business logic implementation via `contexts`, a management framework for `Postgres` and a web server for hosting the `API`.
 
 

@@ -7,3 +7,4 @@
 7. [Testing GenServer `handle_call`](https://github.com/abarr/remote/wiki/7.-Testing-GenServer-%60handle_call%60)
 8. [Context Refactor](https://github.com/abarr/remote/wiki/8.-Context-Refactor)
 9. [Add and Test the API](https://github.com/abarr/remote/wiki/9.-Add-and-Test-the-API)
+[Some Late Changes](https://github.com/abarr/remote/wiki/Some-Late-Changes)

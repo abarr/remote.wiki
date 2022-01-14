@@ -9,7 +9,7 @@ Last night I was thinking about the `GenServer` and how (Based on the requiremen
 @impl true
 def init(config) do
   schedule_update(config.update_interval)
-  {:ok, {%{max_number: Enum.random(0..100), timestamp: nil}, config, []}} - Added an initial empty list
+  {:ok, {%{max_number: Enum.random(0..100), timestamp: nil}, config, []}} # Added an initial empty list
 end
 ...
 ```
